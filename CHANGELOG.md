@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.1.4](https://github.com/monitoring-forge/check-cert-net/compare/v0.1.3...v0.1.4) - 2026-11-30
+
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/check-cert-net/pull/34
+
 ## [v0.1.3](https://github.com/monitoring-forge/check-cert-net/compare/v0.1.2...v0.1.3) - 2026-11-17
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-cert-net/pull/18
