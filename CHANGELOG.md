@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.4](https://github.com/monitoring-forge/check-cert-net/compare/v0.1.3...v0.1.4) - 2026-12-17
+
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/check-cert-net/pull/34
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-cert-net/pull/36
+- go: bump golang.org/x/sys from 0.50.0 to 0.51.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/check-cert-net/pull/37
+
 ## [v0.1.3](https://github.com/monitoring-forge/check-cert-net/compare/v0.1.2...v0.1.3) - 2026-11-17
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-cert-net/pull/18
