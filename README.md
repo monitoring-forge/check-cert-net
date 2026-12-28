@@ -93,3 +93,12 @@ check-cert-net OK: Expiration date: 2020-07-02, 62 days remaining
 
 See [LICENSE](LICENSE).
 
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify check-cert-net_linux_amd64.zip --repo monitoring-forge/check-cert-net
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
