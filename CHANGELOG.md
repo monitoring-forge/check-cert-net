@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.1.4](https://github.com/monitoring-forge/check-cert-net/compare/v0.1.3...v0.1.4) - 2026-12-28
+
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/check-cert-net/pull/34
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-cert-net/pull/36
+- go: bump golang.org/x/sys from 0.50.0 to 0.51.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/check-cert-net/pull/37
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-cert-net/pull/38
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/check-cert-net/pull/39
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/check-cert-net/pull/40
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/check-cert-net/pull/41
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/check-cert-net/pull/42
+
 ## [v0.1.3](https://github.com/monitoring-forge/check-cert-net/compare/v0.1.2...v0.1.3) - 2026-11-17
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-cert-net/pull/18
