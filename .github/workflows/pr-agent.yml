@@ -1,3 +1,6 @@
+# GitHub Actions workflow for PR Agent
+# This workflow triggers on pull request events and issue comments.
+# It runs the PR Agent action to automatically review and suggest improvements for pull requests.
 name: PR Agent
 on:
     pull_request:
